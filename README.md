@@ -63,8 +63,6 @@ poslova, nezavisno od računara korisnika.
 |---|---|
 | ![](screenshots/teget/01-prijava.png) | ![](screenshots/teget/04-smartload-rezultat.png) |
 | ![](screenshots/teget/06-rcva-pregled.png) | ![](screenshots/teget/10-rcva-inbox-raspored.png) |
-| ![](screenshots/teget/11-portal-nalozi.png) | ![](screenshots/teget/12-portal-firme-u-srbiji.png) |
-| ![](screenshots/teget/13-portal-istorijske-cene.png) | ![](screenshots/teget/14-admin-firme-i-korisnici.png) |
 
 </details>
 
